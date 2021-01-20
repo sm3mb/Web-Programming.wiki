@@ -38,5 +38,6 @@ Created the Wiki and named it as "ICP 1" under Web Programming repo.
  All the files are added to the remote repo using Git bash commands.
 
 * Fork any existing repository (Ex: https://github.com/angular/angular)
- Forked the repo.
+ 
+ Forked the repo of React js.
  ![](https://github.com/sm3mb/Web-Programming/blob/main/ICP%201/Documentation/Fork.JPG)
