@@ -2,8 +2,8 @@
 
 ## HTML Task
 * Created the html page as Task 1.html
-* Paragraphs: <p> tag is used to define a paragraph
-* Headings: <h1> to <h6> tags is used to define heading of different font size
+* Paragraphs: p tag is used to define a paragraph
+* Headings: h1 to h6 tags is used to define heading of different font size
 * Unordered List: A collection of related elements with no order
 * Ordered List: A collection of related elements with order
 * div: It is a block level tag used to group various elements acts as a container.
