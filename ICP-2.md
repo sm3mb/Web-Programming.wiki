@@ -18,5 +18,6 @@
 ![](https://github.com/sm3mb/Web-Programming/blob/main/ICP%202/Documentation/Task%201-3.png)
 
 ## CSS Task
+
 ![](https://github.com/sm3mb/Web-Programming/blob/main/ICP%202/Documentation/Task%202.png)
 ![](https://github.com/sm3mb/Web-Programming/blob/main/ICP%202/Documentation/Task%203.png)
