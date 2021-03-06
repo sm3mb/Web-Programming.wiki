@@ -14,6 +14,7 @@
 ![](https://github.com/sm3mb/Web-Programming/blob/main/ICP%207/Documentation/15.png)
 
 * Output
-![](https://github.com/sm3mb/Web-Programming/blob/main/ICP%207/Documentation/14.png)
-![](https://github.com/sm3mb/Web-Programming/blob/main/ICP%207/Documentation/14.png)
-![](https://github.com/sm3mb/Web-Programming/blob/main/ICP%207/Documentation/14.png)
+![](https://github.com/sm3mb/Web-Programming/blob/main/ICP%207/Documentation/1.png)
+![](https://github.com/sm3mb/Web-Programming/blob/main/ICP%207/Documentation/2.png)
+![](https://github.com/sm3mb/Web-Programming/blob/main/ICP%207/Documentation/3.png)
+![](https://github.com/sm3mb/Web-Programming/blob/main/ICP%207/Documentation/4.png)
