@@ -16,6 +16,7 @@
 ![](https://github.com/sm3mb/Web-Programming/blob/main/Mobile%20ICP%204/Documentation/5.JPG)
 
 * Storing the data and Accessing it.
+
 ![](https://github.com/sm3mb/Web-Programming/blob/main/Mobile%20ICP%204/Documentation/6.JPG)
 
 * Output:
