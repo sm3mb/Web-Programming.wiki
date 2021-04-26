@@ -6,7 +6,7 @@ SQLite:
 
 2.Add the following functionality to the app:
 
-•deleting employee or employer details
+•Deleting employee or employer details
 
 •Updating employee details
 
@@ -24,9 +24,9 @@ SQLite:
 
 Firebase:
 1.Open the use case 'Firebase'provided in source code and understand how the control flows from source code to UI
-2.Add  the following functionalities to the app:•
-*Log out
-*Delete feature
+2.Add  the following functionalities to the app:
+* Log out
+* Delete feature
 
 ![](https://github.com/sm3mb/Web-Programming/blob/main/Mobile%20ICP%205/Documentation/firebase1.JPG)
 
