@@ -1,6 +1,10 @@
 # Speech to Text
 
+* Code Snippet
+
 ![](https://github.com/sm3mb/Web-Programming/blob/main/Mobile%20ICP%206/Documentation/Code.JPG)
+
+* Output Screens
 
 ![](https://github.com/sm3mb/Web-Programming/blob/main/Mobile%20ICP%206/Documentation/1.JPG)
 
